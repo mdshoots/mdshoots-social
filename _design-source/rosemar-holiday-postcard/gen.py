@@ -82,23 +82,25 @@ FRONT = f'''
 <div class="a tag" style="left:0;width:725px;top:{B+460}px;text-align:center;color:#7d8189;font-size:6.6px;letter-spacing:.32em">A Rosemar Materials Group Company Family · 2026</div>
 '''
 
-# ---------------- BACK: See you in 2027 ----------------
+# ---------------- BACK: See you in 2027 + mailing areas ----------------
 BACK = f'''
 <div class="full" style="background:linear-gradient(160deg,#1b1e22,#0b0c0e 60%)"></div>
 <div class="a" style="left:0;top:0;width:725px;height:525px">{striation(725,525,op=.08,fade='to left',dense=.7)}</div>
-<div class="a" style="left:0;top:0;width:{B+300}px;height:525px;clip-path:polygon(0 0,100% 0,82% 100%,0 100%);overflow:hidden"><img src="{I}b_bot.jpg" style="width:100%;height:100%;object-fit:cover;object-position:50% 40%"></div>
-<div class="a" style="left:0;top:0;width:{B+300}px;height:525px;clip-path:polygon(0 0,100% 0,82% 100%,0 100%);background:linear-gradient(90deg,rgba(11,12,14,0) 55%,rgba(11,12,14,.55))"></div>
-<svg class="a" style="left:0;top:0" width="725" height="525"><line x1="{B+300}" y1="0" x2="{(B+300)*.82}" y2="525" stroke="{RED}" stroke-width="2.4"/></svg>
-<div class="a tag" style="left:{B+22}px;top:{B+452}px;font-size:7px;color:{OFF};text-shadow:0 1px 6px rgba(0,0,0,.9)"><span style="display:inline-block;width:12px;height:2px;background:{RED};vertical-align:middle;margin-right:6px"></span>Lydel Asphalt · Brookhaven, NY</div>
-<div class="a tag" style="left:{B+330}px;top:{B+44}px;color:{SIL}"><span style="display:inline-block;width:16px;height:2px;background:{RED};vertical-align:middle;margin-right:7px"></span>Thank you for a great year</div>
-<div class="a hx" style="left:{B+322}px;top:{B+66}px;font-size:76px;line-height:.9">See you<br>in <span style="color:{RED}">2027</span>.</div>
-{redline(B+330, B+222, 300)}
-<div class="a body" style="left:{B+330}px;top:{B+246}px;width:330px;font-size:11px">Here’s to another year of building Long Island and the Hudson Valley together. Happy holidays from our family to yours.</div>
-{ticks(B+330, B+318, 340, n=34, op=.35)}
-<img class="a" src="{I}rosemar_white.png" style="left:{B+330}px;top:{B+340}px;width:150px">
-<div class="a" style="left:{B+330}px;top:{B+404}px;width:345px;height:1px;background:rgba(238,235,229,.18)"></div>
-<div class="a" style="left:{B+330}px;top:{B+418}px;width:345px;height:34px;display:flex;align-items:center;justify-content:space-between">
-<img src="{I}ei_white.png" style="height:21px"><img src="{I}lydel_white.png" style="height:23px"><img src="{I}rt28_white.png" style="height:30px"><img src="{I}fh_white.png" style="height:18px"><img src="{I}bam_white.png" style="height:21px"></div>
+<div class="a" style="left:0;top:0;width:{B+212}px;height:{B+250}px;clip-path:polygon(0 0,100% 0,100% 90%,0 100%);overflow:hidden"><img src="{I}b_bot.jpg" style="width:100%;height:100%;object-fit:cover;object-position:50% 35%"></div>
+<svg class="a" style="left:0;top:0" width="{B+214}" height="525"><line x1="0" y1="{B+250}" x2="{B+212}" y2="{B+225}" stroke="{RED}" stroke-width="2.4"/><line x1="{B+213}" y1="0" x2="{B+213}" y2="525" stroke="{RED}" stroke-width="1.6"/></svg>
+<div class="a tag" style="left:{B+20}px;top:{B+212}px;font-size:6.4px;color:{OFF};text-shadow:0 1px 6px rgba(0,0,0,.9)">Lydel Asphalt · Brookhaven, NY</div>
+<img class="a" src="{I}rosemar_white.png" style="left:{B+30}px;top:{B+278}px;width:150px">
+<div class="a" style="left:{B+20}px;top:{B+346}px;width:172px;height:1px;background:rgba(238,235,229,.2)"></div>
+<div class="a" style="left:{B+18}px;top:{B+360}px;width:176px;display:flex;justify-content:space-between;align-items:center"><img src="{I}ei_white.png" style="height:19px"><img src="{I}lydel_white.png" style="height:21px"></div>
+<div class="a" style="left:{B+18}px;top:{B+400}px;width:176px;display:flex;justify-content:space-between;align-items:center"><img src="{I}rt28_white.png" style="height:28px"><img src="{I}fh_white.png" style="height:16px"><img src="{I}bam_white.png" style="height:18px"></div>
+<div class="a tag" style="left:{B+20}px;top:{B+455}px;font-size:6px;color:#80848b;letter-spacing:.22em">Happy Holidays · 2026</div>
+<div class="a tag" style="left:{B+238}px;top:{B+22}px;font-size:6.8px;color:{SIL}"><span style="display:inline-block;width:14px;height:2px;background:{RED};vertical-align:middle;margin-right:6px"></span>Thank you for a great year</div>
+<div class="a hx" style="left:{B+234}px;top:{B+36}px;font-size:40px">See you in <span style="color:{RED}">2027</span>.</div>
+<div class="a" style="left:{B+238}px;top:{B+86}px;font-family:FS;font-size:9.2px;line-height:1.45;color:#cfcdc8"><span style="font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:{OFF}">Rosemar Materials Group</span><br>19B Stiriz Road · Brookhaven, NY 11719</div>
+{ticks(B+238, B+124, 290, n=29, op=.35)}
+<div class="a" style="left:{B+560}px;top:{B+10}px;width:130px;height:110px;background:#f4f2ee;border-left:3px solid {RED}"></div>
+<div class="a" style="left:{B+222}px;top:{B+150}px;width:{725-B-222}px;height:{525-B-150}px;background:#f4f2ee"></div>
+<div class="a" style="left:{B+222}px;top:{B+150}px;width:{725-B-222}px;height:3px;background:linear-gradient(90deg,{RED},{RED} 40%,rgba(200,16,46,0))"></div>
 '''
 
 os.makedirs(D + 'html', exist_ok=True)
