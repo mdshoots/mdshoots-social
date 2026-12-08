@@ -37,11 +37,11 @@ def post(photo, pos, eyebrow, head, sub, tag, call1, call2, head_size=150, photo
 def brand_block(brands):
     dot = f' <span style="color:{GOLD};padding:0 6px">·</span> '
     return f'''<div class="a" style="left:0;top:990px;width:1080px;height:230px;background:linear-gradient(0deg,rgba(8,8,8,.92) 0%,rgba(8,8,8,.75) 70%,rgba(8,8,8,0) 100%)"></div>
-<div class="a lk" style="left:56px;top:1040px;font-size:14px;color:{RED};letter-spacing:.3em">Also in stock</div>
+<div class="a lk" style="left:56px;top:1040px;font-size:14px;color:{RED};letter-spacing:.3em">Also carrying</div>
 <div class="a" style="left:56px;top:1068px;width:975px;font-family:MS;font-weight:800;font-size:21px;line-height:1.6;letter-spacing:.02em;text-transform:uppercase;color:#fff">{dot.join(f'<span style="white-space:nowrap">{b}</span>' for b in brands)}</div>'''
 
 P = {
- '01b_endless-options': post('pavers', '50% 50%', 'Paving stones', 'Endless<br>options', 'Exclusive <span style="color:#d9a54a;font-weight:700">Cambridge</span> colors in stock, on pallets and ready to go.', '', '', '', brands=['ProVia','MSI','Stone Henge','Stonecraft','Markrete','R Stone','Herb Kilmer &amp; Sons','Environmental StoneWorks','Beon Stone','ALLSTONE','Glen-Gery','Belden Brick','Redland Brick','Boral']),
+ '01c_only-at-lake': post('pavers', '50% 50%', '<span style="display:inline-block;border:2px solid #d9a54a;color:#d9a54a;padding:11px 18px 10px 20px;margin-top:-12px">Exclusive Cambridge dealer</span>', 'Only<br>at Lake', 'Exclusive <span style="color:#d9a54a;font-weight:700">Cambridge</span> colorways you won\'t find at any other yard. In stock, on pallets and ready for your next project.', '', '', '', head_size=158, brands=['ProVia','MSI','Stone Henge','Stonecraft','Markrete','R Stone','Herb Kilmer &amp; Sons','Environmental StoneWorks','Beon Stone','ALLSTONE','Glen-Gery','Belden Brick','Redland Brick','Boral']),
  '02_bulk-materials': post('bulk', '42% 50%', 'Landscape materials', 'Bulk<br>materials', 'Mulch, topsoil, sand, gravel and stone, loaded at the yard.', 'Bulk materials · Ronkonkoma', 'Loaded at the yard', 'Delivery from Montauk to Manhattan'),
  '03_mason-supplies': post('mason', '50% 62%', 'Mason supplies', 'Mason<br>supplies', 'Cement, mortar, sand, block and brick for every job.', 'Mason supplies · Ronkonkoma', 'Contractors and homeowners', 'Delivery from Montauk to Manhattan'),
  '04b_natural-stone': post('stone2', '45% 28%', 'Flagstone &amp; natural stone', 'Natural<br>stone', 'Flagstone, steps, wall stone and boulders for patios, walkways and walls.', 'Natural stone · Ronkonkoma', 'Pick it out at the yard', 'Delivery from Montauk to Manhattan'),
