@@ -38,9 +38,9 @@ P = {
  '01_pavers-in-stock': post('pavers', '50% 55%', 'Paving stones', 'Pavers<br>in stock', 'Cambridge, Provia, MSI and more, on pallets and ready to go.', 'Paving stones · Ronkonkoma', 'Patios · walkways · driveways', 'Delivery from Montauk to Manhattan'),
  '02_bulk-materials': post('bulk', '42% 50%', 'Landscape materials', 'Bulk<br>materials', 'Mulch, topsoil, sand, gravel and stone, loaded at the yard.', 'Bulk materials · Ronkonkoma', 'Loaded at the yard', 'Delivery from Montauk to Manhattan'),
  '03_mason-supplies': post('mason', '50% 62%', 'Mason supplies', 'Mason<br>supplies', 'Cement, mortar, sand, block and brick for every job.', 'Mason supplies · Ronkonkoma', 'Contractors and homeowners', 'Delivery from Montauk to Manhattan'),
- '04_natural-stone': post('stone', '40% 55%', 'Flagstone &amp; natural stone', 'Natural<br>stone', 'Flagstone, steps, wall stone and boulders for patios, walkways and walls.', 'Natural stone · Ronkonkoma', 'Pick it out at the yard', 'Delivery from Montauk to Manhattan'),
+ '04b_natural-stone': post('stone2', '45% 28%', 'Flagstone &amp; natural stone', 'Natural<br>stone', 'Flagstone, steps, wall stone and boulders for patios, walkways and walls.', 'Natural stone · Ronkonkoma', 'Pick it out at the yard', 'Delivery from Montauk to Manhattan'),
  '05_sand-gravel-stone': post('sand', '50% 60%', 'Sand · gravel · stone', 'Sand, gravel<br>&amp; stone', 'Screened sand and stone for bases, bedding and backfill.', 'Bulk aggregates · Ronkonkoma', 'Bulk bags and full loads', 'Delivery from Montauk to Manhattan', head_size=124),
- '06_we-deliver': post('deliver', '50% 48%', 'Delivery', 'We<br>deliver', 'Pavers, stone and bulk materials delivered to your job site.', 'Lake fleet · Ronkonkoma', 'On time, on site', 'From Montauk to Manhattan'),
+ '06b_we-deliver': post('deliver2', '50% 66%', 'Delivery', 'We<br>deliver', 'Pavers, stone and bulk materials delivered to your job site.', 'Lake fleet · Ronkonkoma', 'On time, on site', 'From Montauk to Manhattan'),
 }
 os.makedirs(f'{D}/html', exist_ok=True)
 for k, v in P.items():
