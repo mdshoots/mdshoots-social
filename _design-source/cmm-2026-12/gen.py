@@ -57,18 +57,18 @@ def footer(tag):
 # photo is shifted down 40px; positions are in canvas px
 DX1, DY1, TX1, TY1, T2X, T2Y, EX, EY = 721, 740, 978, 530, 990, 745, 420, 700
 D_ = {}
-D_['01_septic-install'] = page(f'''
+D_['01_sanitary-system'] = page(f'''
 <img class="a" src="{I}septic_wide.jpg" style="left:0;top:190px;width:1080px;-webkit-mask-image:linear-gradient(180deg,transparent 0,rgba(0,0,0,.6) 90px,#000 230px)">
 {grad(f'linear-gradient(180deg,{INK} 0%,{INK} 9%,rgba(14,13,12,.85) 16%,rgba(14,13,12,.45) 24%,rgba(14,13,12,0) 33%,rgba(14,13,12,0) 60%,rgba(14,13,12,.7) 70%,{INK} 77%)')}
 {grad('radial-gradient(90% 60% at 60% 48%,rgba(235,129,35,.10),rgba(0,0,0,0) 60%)')}
-<div class="a k" style="left:60px;top:48px"><span class="dash"></span>Septic System Installation</div>
+<div class="a k" style="left:60px;top:48px"><span class="dash"></span>Sanitary System Installation</div>
 <div class="a h" style="left:56px;top:82px;font-size:118px">Built Right</div>
 <div class="a h gt" style="left:56px;top:200px;font-size:118px;padding-right:10px">Below Grade</div>
-<div class="a k" style="left:60px;top:340px;font-size:17px"><span class="dash" style="width:22px;background:{RED}"></span>Install in Progress</div>
+<div class="a k" style="left:60px;top:340px;font-size:17px"><span class="dash" style="width:22px;background:{RED}"></span>Bridgehampton, New York</div>
 <div class="a k" style="right:44px;top:343px;font-size:13px;color:rgba(255,255,255,.7)">Aerial View</div>
 {frame(40, 372, 1040, 960)}
-{grid(['Excavation', 'Septic<br>Tanks', 'Leaching<br>Rings', 'Backfill +<br>Grading'])}
-{footer('Complete septic installs, from the first dig to the final grade.')}
+{grid(['Excavation', 'Sanitary<br>Tanks', 'Leaching<br>Rings', 'Backfill +<br>Grading'])}
+{footer('Complete sanitary system installs, from the first dig to the final grade.')}
 ''')
 
 if __name__ == '__main__':
