@@ -61,24 +61,12 @@ D_['01_septic-install'] = page(f'''
 <img class="a" src="{I}septic.jpg" style="left:0;top:40px;width:1080px;height:1350px;object-fit:cover">
 {grad(f'linear-gradient(180deg,{INK} 0%,rgba(14,13,12,.92) 14%,rgba(14,13,12,.55) 24%,rgba(14,13,12,.05) 36%,rgba(14,13,12,0) 58%,rgba(14,13,12,.7) 70%,{INK} 77%)')}
 {grad('radial-gradient(90% 60% at 60% 48%,rgba(235,129,35,.10),rgba(0,0,0,0) 60%)')}
-<div class="a k" style="left:60px;top:48px"><span class="dash"></span>From Dig-Out to Final Grade</div>
-<div class="a h" style="left:56px;top:82px;font-size:128px">Septic</div>
-<div class="a h gt" style="left:56px;top:196px;font-size:128px;padding-right:10px">Systems</div>
+<div class="a k" style="left:60px;top:48px"><span class="dash"></span>Septic System Installation</div>
+<div class="a h" style="left:56px;top:82px;font-size:118px">Built Right</div>
+<div class="a h gt" style="left:56px;top:200px;font-size:118px;padding-right:10px">Below Grade</div>
 <div class="a k" style="left:60px;top:340px;font-size:17px"><span class="dash" style="width:22px;background:{RED}"></span>Install in Progress</div>
 <div class="a k" style="right:44px;top:343px;font-size:13px;color:rgba(255,255,255,.7)">Aerial View</div>
 {frame(40, 372, 1040, 960)}
-{ring(DX1, DY1, 86)}
-{leader([(DX1, DY1+86), (DX1, 900)])}
-{chip('Leaching Ring', 560, 884)}
-{ring(TX1, TY1, 74, '#fff')}
-{leader([(TX1, TY1-74), (TX1, 420)])}
-{chip('Septic Tank', 40, 404, right=True)}
-{ring(T2X, T2Y, 80)}
-{leader([(T2X, T2Y+80), (T2X, 840)])}
-{chip('Leaching Pool', 40, 832, right=True)}
-{dot(EX, EY)}
-{leader([(EX, EY), (EX, 900)])}
-{chip('Excavation', 300, 884)}
 {grid(['Excavation', 'Septic<br>Tanks', 'Leaching<br>Rings', 'Backfill +<br>Grading'])}
 {footer('Complete septic installs, from the first dig to the final grade.')}
 ''')
